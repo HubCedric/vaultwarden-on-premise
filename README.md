@@ -17,7 +17,7 @@ Au départ, mon papa et moi-même utilisions une instance installée sur un Rasp
 
 De nombreuses difficultés ont été rencontrées, notamment une carte SD qui a cessé de fonctionner, ou plus pénible des coupures internet. Certaines coupures ont duré jusqu’à deux semaines. J’ai donc cherché à rendre le service disponible depuis un autre site, sans que les utilisateurs aient à modifier quoi que ce soit sur leurs appareils, afin de pouvoir répondre aux problématiques de coupures réseau, coupure électrique et risque physique d'un site.
 
-## Comment fonctionne la bascule ?
+## Comment fonctionne l'infrastructure mise en place ?
 
 J’utilise aujourd’hui trois serveurs, chacun hébergé sur un site différent.
 
@@ -35,7 +35,7 @@ Si Caddy ne parvient plus à joindre cette machine, il peut transmettre les nouv
 
 Les deux serveurs se transmettent les modifications enregistrées dans leurs bases respectives. C’est ce qu’on appelle la **réplication**. Les échanges entre les trois sites passent par un réseau privé WireGuard.
 
-## Pourquoi surveiller un service qui répond correctement ?
+## Une surveillance accrue malgré un service en apparence fonctionnel
 
 En juillet 2026, j’ai pu continuer à utiliser mon coffre alors que les bases de données avaient cessé de se synchroniser. La page de connexion s’affichait normalement. C’est en comparant les données des deux serveurs que j’ai mesuré l’étendue du problème.
 
