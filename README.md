@@ -13,9 +13,9 @@
 
 Depuis mars 2024, j’héberge moi-même mon gestionnaire de mots de passe. Sur mon téléphone et mon ordinateur, j’utilise les applications Bitwarden. Pour synchroniser le contenu de mon coffre entre mes appareils, j’utilise Vaultwarden, un serveur compatible avec ces applications.
 
-Au départ, mon père et moi utilisions un Raspberry Pi installé à mon domicile. Pour synchroniser ses mots de passe depuis chez lui, mon père dépendait donc aussi de ma connexion Internet.
+Au départ, mon papa et moi-même utilisions une instance installée sur un Raspberry Pi, qui se trouvait à mon domicile. Pour synchroniser ses mots de passe depuis chez lui, mon papa dépendait donc aussi de ma connexion Internet, au même titre que moi-même en étant en dehors de chez moi par exemple.
 
-Certaines coupures ont duré jusqu’à deux semaines. J’ai donc cherché à rendre le service disponible depuis un autre site, sans que les utilisateurs aient à modifier quoi que ce soit sur leurs appareils.
+De nombreuses difficultés ont été rencontrées, notamment une carte SD qui a cessé de fonctionner, ou plus pénible des coupures internet. Certaines coupures ont duré jusqu’à deux semaines. J’ai donc cherché à rendre le service disponible depuis un autre site, sans que les utilisateurs aient à modifier quoi que ce soit sur leurs appareils, afin de pouvoir répondre aux problématiques de coupures réseau, coupure électrique et risque physique d'un site.
 
 ## Comment fonctionne la bascule ?
 
