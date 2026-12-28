@@ -1,4 +1,4 @@
-# Vaultwarden haute disponibilité
+# Vaultwarden - Haute disponibilité
 
 [![Vaultwarden](https://img.shields.io/badge/Vaultwarden-self--hosted-175DDC?logo=bitwarden&logoColor=white)](https://github.com/dani-garcia/vaultwarden)
 [![Caddy](https://img.shields.io/badge/Caddy-reverse%20proxy-1F88C0?logo=caddy&logoColor=white)](https://caddyserver.com/)
@@ -11,9 +11,15 @@
 [![Linux](https://img.shields.io/badge/Linux-infrastructure-FCC624?logo=linux&logoColor=black)](https://www.kernel.org/)
 [![Documentation](https://img.shields.io/badge/documentation-français-0055A4)](docs/02-architecture.md)
 
-Depuis mars 2024, j’héberge moi-même mon gestionnaire de mots de passe. Sur mon téléphone et mon ordinateur, j’utilise les applications Bitwarden. Pour synchroniser le contenu de mon coffre entre mes appareils, j’utilise Vaultwarden, un serveur compatible avec ces applications.
+Depuis mars 2024, j’héberge moi-même mon gestionnaire de mots de passe. J'utilise la solution Bitwarden, donc application mobile et extension pour navigateur, en revanche le serveur utilise Vaultwarden. 
 
-Au départ, mon papa et moi-même utilisions une instance installée sur un Raspberry Pi, qui se trouvait à mon domicile. Pour synchroniser ses mots de passe depuis chez lui, mon papa dépendait donc aussi de ma connexion Internet, au même titre que moi-même en étant en dehors de chez moi par exemple.
+Bitwarden permet également d'auto héberger son application, alors pourquoi avoir décidé d'utiliser une solution alternative ? En réalité, les serveurs que j'utilisais au départ (et même encore aujourd'hui) utilisaient une architecture de processeur qui n'était pas compatible avec les solutions officielles de Bitwarden, d'où l'intérêt d'avoir basculé vers Vaultwarden qui lui est compatible.
+
+Vaultwarden fonctionne a peu près de la même manière que Bitwarden pour l'utilisateur final, la seule différence c'est le style du coffre web et les logos qui diffèrent. Cela dit, il est tout à fait possible de modifier cela à notre guise, c'est un des gros avantages de l'auto hébergement d'applications open-source.
+
+La seule différence se situe au niveau serveur. J'ignore comment fonctionne Bitwarden au niveau applicatif et maintien en condition opérationnel côté serveur, mais il est très probable qu'il y ait des différences de fonctionnement interne avec Vaultwarden.
+
+Au départ, mon papa et moi-même utilisions une instance installée sur un Raspberry Pi, qui se trouvait à mon domicile. Pour synchroniser ses mots de passe depuis chez lui, mon papa dépendait donc de ma connexion Internet, au même titre que moi-même en étant en dehors de chez moi par exemple.
 
 De nombreuses difficultés ont été rencontrées, notamment une carte SD qui a cessé de fonctionner, ou plus pénible des coupures internet. Certaines coupures ont duré jusqu’à deux semaines. J’ai donc cherché à rendre le service disponible depuis un autre site, sans que les utilisateurs aient à modifier quoi que ce soit sur leurs appareils, afin de pouvoir répondre aux problématiques de coupures réseau, coupure électrique et risque physique d'un site.
 
